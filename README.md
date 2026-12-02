@@ -1,9 +1,11 @@
-# KAAVAAK — Aerospace & Aviation Knowledge Atlas
+# KAAVAAK — Aerospace & Aviation Scout & Knowledge Atlas
 
 **Version:** 0.2.0 (foundation)  
 **Scope:** Universal aerospace domain — fixed-wing aircraft, rotorcraft, UAS, eVTOL, experimental aircraft, military aircraft, launch vehicles, spacecraft, satellites, ground support and maintenance systems.
 
-KAAVAAK is a structured, traceable engineering knowledge repository. It separates shared engineering knowledge from platform-specific certification, operating, maintenance and parts requirements.
+**Semantic identity:** KAAVAAK (کاوک) — the small explorer/scout. Its mission is to discover, verify, map and continuously monitor authoritative aerospace and aviation knowledge sources. The atlas is the structured, traceable knowledge map produced by that scouting work.
+
+KAAVAAK separates shared engineering knowledge from platform-specific certification, operating, maintenance and parts requirements. Discovery, ingestion, technical verification and engineering approval are distinct states.
 
 ## Repository status
 
@@ -49,6 +51,8 @@ KAAVAAK is a learning and research library, not an approved design data system, 
 
 ## Start here
 
+- `GOVERNANCE/SOURCE_SCOUTING_WORKFLOW.md`
+- `CATALOGUE/SOURCE_DISCOVERY_QUEUE.csv`
 - `CATALOGUE/SOURCE_REGISTER.csv`
 - `CATALOGUE/STANDARDS_REGISTER.csv`
 - `CATALOGUE/PLATFORM_TAXONOMY.md`
