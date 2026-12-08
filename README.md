@@ -11,6 +11,17 @@ KAAVAAK separates shared engineering knowledge from platform-specific certificat
 
 This is the **foundation and source-catalogue release**, not a complete downloaded technical library. The first batch of official source records and the domain taxonomy is committed. External PDF downloads are not included unless explicitly listed under `assets/` with verified checksums and rights metadata.
 
+## Catalogue validation
+
+GitHub Actions validates the source and standards registers on relevant pushes and pull requests. Run the same checks locally:
+
+```bash
+python scripts/validate_catalogue.py
+python -m unittest discover -s tests -v
+```
+
+The validator checks CSV headers, row shape, stable-ID uniqueness, required source metadata and absolute HTTPS URL syntax. It does not verify external URL reachability, rights ownership or engineering approval.
+
 ## Architecture
 
 - `01_FOUNDATIONS` — mathematics, physics, fluids, thermodynamics, materials.
